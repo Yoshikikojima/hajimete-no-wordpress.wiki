@@ -1,5 +1,3 @@
-# WordPress 入門
-
 ## 1.準備
 
 - [*] 1-1 WordPress とは何か？
