@@ -37,9 +37,9 @@
 
 ## カスタマイズ応用編
 
-- [] カスタム投稿とカスタムタクソノミー
+- [*] カスタム投稿とカスタムタクソノミー
   - https://haniwaman.com/custom-post-type-ui/
-- [] カスタムフィールド
+- [*] カスタムフィールド
   - https://haniwaman.com/advanced-custom-fields/
 - カスタムブロック
 
